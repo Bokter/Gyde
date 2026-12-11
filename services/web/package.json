@@ -22,9 +22,9 @@
   "dependencies": {
     "@anthropic-ai/sdk": "catalog:",
     "@auth/drizzle-adapter": "catalog:",
-    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
-    "@fontsource-variable/figtree": "^5.3.0",
-    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@gyde/contracts": "workspace:*",
     "@gyde/design-tokens": "workspace:*",
     "drizzle-orm": "catalog:",
